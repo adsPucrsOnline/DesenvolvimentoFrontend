@@ -1,0 +1,14 @@
+{
+  "name": "corre-junto-api",
+  "version": "1.0.0",
+  "description": "API REST de apoio ao projeto prático de Desenvolvimento de Sistemas Frontend (grupo de corrida Corre Junto).",
+  "private": true,
+  "scripts": {
+    "prestart": "node seed.js --se-ausente",
+    "start": "json-server db.json --port 5000",
+    "reset": "node seed.js"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}
